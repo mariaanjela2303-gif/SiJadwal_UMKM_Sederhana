@@ -1,0 +1,16 @@
+id,nama,predecessor,durasi_cpm,a,m,b
+A,Menentukan konsep produk dan target pasar,,2,1,2,3
+B,Survei bahan baku dan pemasok,A,3,2,3,4
+C,Menyusun resep awal,B,2,1,2,3
+D,Produksi uji coba,C,2,2,2,3
+E,Evaluasi dan penetapan spesifikasi produk,D,1,1,1,2
+F,Mendesain kemasan dan label,E,3,2,3,4
+G,Memesan dan menerima kemasan,F,5,4,5,7
+H,Pengadaan bahan baku produksi perdana,E,2,1,2,4
+I,Persiapan dan pemeriksaan peralatan,E,3,2,3,5
+J,Melaksanakan produksi perdana,"H,I",2,1,2,3
+K,Pemeriksaan mutu hasil produksi,J,1,1,1,2
+L,Pengemasan dan pemberian label,"G,K",2,1,2,3
+M,Pembuatan foto dan materi promosi,L,2,2,2,3
+N,Persiapan katalog dan kanal penjualan,M,1,1,1,2
+O,Peluncuran penjualan perdana,N,1,1,1,2
