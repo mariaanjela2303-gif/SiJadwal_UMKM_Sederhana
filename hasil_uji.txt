@@ -1,0 +1,15 @@
+test_backward_short_terminal (test_engine.EngineTests.test_backward_short_terminal) ... ok
+test_baseline (test_engine.EngineTests.test_baseline) ... ok
+test_invalid (test_engine.EngineTests.test_invalid) ... ok
+test_multiple_starts_ends_and_paths (test_engine.EngineTests.test_multiple_starts_ends_and_paths) ... ok
+test_order_independent (test_engine.EngineTests.test_order_independent) ... ok
+test_pert (test_engine.EngineTests.test_pert) ... ok
+test_scenarios (test_engine.EngineTests.test_scenarios) ... ok
+test_schedule_constraints (test_engine.EngineTests.test_schedule_constraints) ... ok
+test_zero_variance (test_engine.EngineTests.test_zero_variance) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.003s
+
+OK
+(test_ui memerlukan Streamlit terpasang dan belum dijalankan pada pembaruan ini)
